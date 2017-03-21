@@ -1,5 +1,7 @@
 #### Executing MySQL statements
 
+Examples on how to use the scripts and / or the docker containers.
+
 ```bash
 docker-compose -f docker-compose.local.yml exec db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_ROOT_PASSWORD" -e "CREATE DATABASE IF NOT EXISTS $MYSQL_DATABASE"'
 ```
