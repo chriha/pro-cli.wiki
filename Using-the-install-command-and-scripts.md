@@ -22,8 +22,12 @@ You can add your own scripts to hook into pro-cli and use them as *commands*.
 {
   "scripts": {
     "watch": "project npm run watch",
-    "clean": "project composer clear-cache && project artisan optimize"
+    "clean": {
+      "command": "project composer clear-cache && project artisan optimize",
+      "description": "Clean up the project"
+    }
   }
+
 }
 ```
 
