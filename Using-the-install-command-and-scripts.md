@@ -1,19 +1,3 @@
-## Installation scripts
-
-To use the `project install` command, you should add all your scripts that install the application to the `install` property of the configuration file.
-
-```json
-{
-  "install": {
-    "import-dump": "docker-compose exec -T db sh -c 'mysql -u\"$MYSQL_USER\" -p\"$MYSQL_ROOT_PASSWORD\" database_to_import < dumps/dump.sql'",
-    "composer": "project composer install",
-    "npm-install": "project npm install",
-    "migrations": "project artisan migrate",
-    "seeds": "project artisan db:seed ..."
-  }
-}
-```
-
 ## Scripts
 
 You can add your own scripts to hook into pro-cli and use them as *commands*.
@@ -27,7 +11,6 @@ You can add your own scripts to hook into pro-cli and use them as *commands*.
       "description": "Clean up the project"
     }
   }
-
 }
 ```
 
@@ -50,4 +33,20 @@ project compose exec db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_ROOT_PASSWORD" -e
 
 ```bash
 project compose exec -T db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_ROOT_PASSWORD" fubar < /dumps/some-date.sql'
+```
+
+#### Run whole installation scripts
+
+```json
+{
+    "scripts": {
+        "install": {
+            "import-dump": "docker-compose exec -T db sh -c 'mysql -u\"$MYSQL_USER\" -p\"$MYSQL_ROOT_PASSWORD\" database_to_import < dumps/dump.sql'",
+            "composer": "project composer install",
+            "npm-install": "project npm install",
+            "migrations": "project artisan migrate",
+            "seeds": "project artisan db:seed ..."
+        }
+    }
+}
 ```
