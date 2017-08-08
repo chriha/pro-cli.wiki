@@ -49,4 +49,4 @@ Contains all the (shell) scripts required for your project setup. Examples are:
 - etc.
 
 ### `src` directory
-The `src` directory is where your actual application lives, and only there. It'll be the root of your web service and on any deployed server. It should have it's own `.gitignore` and an `.env` file for environment variables, needed by the application.
+The `src` directory is where your actual application lives, and only there. It'll be the root of your web service and on any deployed server. It should have its own `.gitignore` and an `.env` file for environment variables, needed by the application. If your application has no environment variables, consider that in you `docker-compose.YOUR_ENV.yml` of your web service (`services.web.env_file`).
