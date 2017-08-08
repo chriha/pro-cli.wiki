@@ -5,8 +5,14 @@ Each project / environment has its `docker-compose.yml` which should not be touc
 
 
 ## Commands
-Commands are depending on the project type. List them via the `project` command. If you are inside a project, pro-cli will show you all available commands for that specific type (PHP, Laravel, etc.). Outside the projects, you will just see the commands, that are specific to pro-cli.
+Commands are depending on the project type. List them via the `project` or `project help` command. If you are inside a project, pro-cli will show you all available commands including the ones you specified in your project specific `pro-cli.json`.
 
 
 ### Logs
 Tail logs of all or just specific services. See `project logs -h` for further help.
+
+### Using bash or running other commands inside a service (container)
+Just replace `SERVICE` with the service in which you would like to execute the command.
+```bash
+project exec SERVICE bash|OR_ANY_OTHER_CMD
+```
