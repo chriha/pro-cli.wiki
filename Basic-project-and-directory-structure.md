@@ -36,3 +36,17 @@ The `conf` directory contains all your configuration files for your environment 
 This directory is basically the dockers volume and contains all the stored data, used by each service. Don't touch it, just ignore it.
 
 ### `docker-compose.yml`
+The `docker-compose.yml` file is the most important file for your environment configuration and should not be touched. If you would like to change a service, create your own `docker-compose.YOUR_ENV.yml` and change it to your needs. `YOUR_ENV` should have the same value as the `env`-parameter in your `pro-cli.json`.
+
+### `pro-cli.json`
+pro-cli's configuration file. Main feature of this file are the [commands](https://github.com/chriha/pro-cli/wiki/Using-the-install-command-and-scripts) which you can specify individually.
+
+### `scripts` directory
+Contains all the (shell) scripts required for your project setup. Examples are:
+- create SSL certificate for the web service
+- deployment scripts
+- environment clean up
+- etc.
+
+### `src` directory
+The `src` directory is where your actual application lives, and only there. It'll be the root of your web service and on any deployed server. It should have it's own `.gitignore` and an `.env` file for environment variables, needed by the application.
