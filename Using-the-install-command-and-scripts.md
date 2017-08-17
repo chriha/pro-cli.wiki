@@ -36,7 +36,7 @@ project compose exec -T db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_ROOT_PASSWORD"
 ```
 
 #### Run whole installation scripts
-
+Setup your whole environment with just a single command like `project install`:
 ```json
 {
     "scripts": {
@@ -44,8 +44,7 @@ project compose exec -T db sh -c 'mysql -u"$MYSQL_USER" -p"$MYSQL_ROOT_PASSWORD"
             "import-dump": "docker-compose exec -T db sh -c 'mysql -u\"$MYSQL_USER\" -p\"$MYSQL_ROOT_PASSWORD\" database_to_import < dumps/dump.sql'",
             "composer": "project composer install",
             "npm-install": "project npm install",
-            "migrations": "project artisan migrate",
-            "seeds": "project artisan db:seed ..."
+            "migrations": "project artisan migrate --seed"
         }
     }
 }
