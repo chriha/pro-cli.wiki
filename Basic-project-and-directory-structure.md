@@ -5,7 +5,7 @@ This is how a typical project structure with pro-cli looks like:
 ├── .gitignore
 ├── conf
 │   └── .gitkeep
-├── data
+├── temp
 │   └── ...
 ├── docker-compose.yml
 ├── pro-cli.json
@@ -32,7 +32,7 @@ The `conf` directory contains all your configuration files for your environment 
 - supervisor configurations
 - etc.
 
-### `data` directory
+### `temp` directory
 This directory is basically the dockers volume and contains all the stored data, used by each service. Don't touch it, just ignore it.
 
 ### `docker-compose.yml`
