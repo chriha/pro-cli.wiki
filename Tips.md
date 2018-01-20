@@ -18,3 +18,28 @@ npm run dev
 npm run watch
 npm run production
 ```
+
+### Using Jarvis with Laravel Mix
+Install the package
+```shell
+project npm install -D webpack-jarvis
+```
+
+Update the Webpack config `./src/webpack.mix.js`.
+```js
+const Jarvis = require('webpack-jarvis');
+
+mix.webpackConfig({
+    plugins: [
+        new Jarvis({
+            port: 1337 // optional: set a port
+        })
+    ]
+});
+```
+
+Run the watcher and expose the port
+```shell
+project compose run -p 1337:1337 -w /var/www node npm run watch
+```
+The Jarvis dashboard will be available at [http://localhost:1337/](http://localhost:1337/)
