@@ -19,7 +19,7 @@ npm run watch
 npm run production
 ```
 
-### Using Jarvis with Laravel Mix
+### Using [Jarvis](https://github.com/zouhir/jarvis) with Laravel Mix
 Install the package
 ```shell
 project npm install -D webpack-jarvis
