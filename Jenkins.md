@@ -36,3 +36,9 @@ project build stage [--branch=develop]
 project build -o|--output stage
 ```
 Parameters used in the build command will overwrite existing parameters from `pro-cli.json`.
+
+## Tips
+```shell
+# start builds immediately instead of adding them to the queue with the delay-parameter
+project build stage --delay=0sec
+```
