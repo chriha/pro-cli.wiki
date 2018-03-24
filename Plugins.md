@@ -43,3 +43,4 @@ If you like to change the order of when your plugin should be included, you can 
 ## Available Plugins
 - **[Jenkins](https://github.com/chriha/pro-cli-jenkins):** lets you start Jenkins builds and print the console output
 - **[ngrok](https://github.com/chriha/pro-cli-ngrok):** expose your application securely to the internet with [ngrok](https://ngrok.com)
+- **[share](https://github.com/chriha/pro-cli-share):** share your project within the local network
