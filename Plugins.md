@@ -2,22 +2,32 @@
 To manage a plugin, use the appropriate commands:
 ```bash
 # install, uninstall and update a plugin
-project plugin [install|uninstall|update] VENDOR/REPOSITORY
+project plugins [install|uninstall|update] VENDOR/REPOSITORY
 ```
 `VENDOR/REPOSITORY` is basically the Github URI to the according repository. If you want to manage external Git repositories, then use the complete URL instead of just the URI. For example:
 ```bash
-project plugin install https://github.com/chriha/pro-cli-jenkins.git
+project plugins install https://github.com/chriha/pro-cli-jenkins.git
 ```
 
 ### List installed plugins
 To list all your installed plugins:
 ```bash
-project plugin list
+project plugins show -i
+```
+
+### List and search available plugins
+To list all available plugins:
+```bash
+project plugins show -a
+```
+To search available plugins:
+```bash
+project plugins search [YOUR_SEARCH]
 ```
 
 ## Writing a plugin
 You can write your own plugin for **pro-cli**.
-> Plugins are included after initialization and will / can overwrite existing commands!
+> Plugins are included after initialisation and will / can overwrite existing commands!
 
 Plugins need to have at least the `plugin.sh` to get included:
 ```
