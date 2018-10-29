@@ -2,9 +2,9 @@ If you are using Jenkins, you can start your jobs / builds from the `project` co
 
 Jenkins URL and credentials need to be set globally:
 ```shell
-project config -g jenkins.url "http://JENKINS"
 project config -g jenkins.user USER
 project config -g jenkins.token TOKEN
+project config jenkins.url "http://JENKINS"
 ```
 
 `pro-cli.json` configuration:
